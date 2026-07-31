@@ -1,0 +1,23 @@
+[gd_resource type="Theme" format=3 uid="uid://wuq8hr134yul"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_abq77"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xqjwj"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fnfpn"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0ghcg"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_337ge"]
+bg_color = Color(0, 0, 0, 0)
+
+[resource]
+Button/styles/disabled = SubResource("StyleBoxFlat_abq77")
+Button/styles/focus = SubResource("StyleBoxFlat_xqjwj")
+Button/styles/hover = SubResource("StyleBoxFlat_fnfpn")
+Button/styles/normal = SubResource("StyleBoxFlat_0ghcg")
+Button/styles/pressed = SubResource("StyleBoxFlat_337ge")

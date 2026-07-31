@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://djd32u7c5cv2c"]
+
+[ext_resource type="Theme" uid="uid://wuq8hr134yul" path="res://addons/shine_plugin/Btn/Theme/Empty_Btn.tres" id="1_umdxf"]
+[ext_resource type="Script" uid="uid://cwh58q18ju5jo" path="res://addons/shine_plugin/Btn/Shine_Btn.cs" id="2_0miaj"]
+[ext_resource type="Texture2D" uid="uid://ckeaewp2cey7a" path="res://icon.svg" id="3_wppxa"]
+
+[node name="Node2D" type="Node2D" unique_id=1643969608]
+
+[node name="Shine_Btn" type="Button" parent="." unique_id=998351335 node_paths=PackedStringArray("Btn_Sprite")]
+offset_left = 343.0
+offset_top = 211.0
+offset_right = 714.0
+offset_bottom = 419.0
+pivot_offset = Vector2(58.5, 55.5)
+focus_next = NodePath("../Button")
+focus_previous = NodePath("../Button")
+theme = ExtResource("1_umdxf")
+script = ExtResource("2_0miaj")
+Btn_Sprite = NodePath("Sprite2D")
+theme = ExtResource("1_umdxf")
+metadata/_custom_type_script = "uid://cwh58q18ju5jo"
+
+[node name="Sprite2D" type="Sprite2D" parent="Shine_Btn" unique_id=2085191469]
+position = Vector2(145, 51)
+texture = ExtResource("3_wppxa")
+
+[node name="Button" type="Button" parent="." unique_id=917772062]
+offset_left = 116.0
+offset_top = 211.0
+offset_right = 330.0
+offset_bottom = 279.0
+focus_next = NodePath("../Shine_Btn")
+focus_previous = NodePath("../Shine_Btn")
