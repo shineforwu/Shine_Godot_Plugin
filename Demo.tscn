@@ -11,7 +11,7 @@ offset_left = 343.0
 offset_top = 211.0
 offset_right = 714.0
 offset_bottom = 419.0
-pivot_offset = Vector2(58.5, 55.5)
+pivot_offset = Vector2(185.5, 104)
 focus_next = NodePath("../Button")
 focus_previous = NodePath("../Button")
 theme = ExtResource("1_umdxf")
@@ -21,7 +21,7 @@ theme = ExtResource("1_umdxf")
 metadata/_custom_type_script = "uid://cwh58q18ju5jo"
 
 [node name="Sprite2D" type="Sprite2D" parent="Shine_Btn" unique_id=2085191469]
-position = Vector2(145, 51)
+position = Vector2(185.5, 104)
 texture = ExtResource("3_wppxa")
 
 [node name="Button" type="Button" parent="." unique_id=917772062]
