@@ -13,16 +13,6 @@ using System;
 /// </summary>
 public partial class Shine_Btn : Button
 {
-	Shine_Btn()
-	{
-		this.MouseEntered += Shake;
-		this.FocusEntered += Shake;
-	}
-	~Shine_Btn()
-	{
-		this.MouseEntered -= Shake;
-		this.FocusEntered -= Shake;
-	}
 	#region Member variable / 成员变量
 	#region 导出属性 [Export] / Export Properties [Export]
 	/// <summary>
@@ -76,10 +66,14 @@ public partial class Shine_Btn : Button
 		{
 			this.PivotOffset = this.Size / 2f;
 		}
+		this.MouseEntered += Shake;
+		this.FocusEntered += Shake;
 	}
 
 	public override void _ExitTree()
 	{
+		this.MouseEntered -= Shake;
+		this.FocusEntered -= Shake;
 	}
 	#endregion Godot 自带方法 / Godot Built-in Methods
 	#region 自定义方法 / Custom Methods

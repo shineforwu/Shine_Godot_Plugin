@@ -12,8 +12,7 @@
 
 # Ignore Godot engine cache and configuration folder
 **.godot/
-**/*.uid
-**/*.import
+addons/**/*.cs.uid
 #
 **.vscode/
 
