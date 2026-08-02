@@ -1,0 +1,7 @@
+# Normalize line endings for all files that Git considers text files.
+* text=auto eol=lf
+# 当从资产库下载时，只包含 addons 文件夹
+# When downloading from the asset library, only the addons folder is included
+/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore
